@@ -1,0 +1,5 @@
+print("====BIODATA====")
+print("name = Twesha")
+print("btech 2nd year")
+print("age =  20")
+print("currently learning python")
